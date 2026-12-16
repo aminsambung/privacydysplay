@@ -1,3 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">PCX Speedo</string>
+    <string name="app_name">Privacy Display</string>
+    <string name="tile_label">Privacy Display</string>
+    <string name="a11y_desc">Dipakai untuk mendeteksi aplikasi yang sedang terbuka dan kolom kata sandi/PIN agar filter privasi layar bisa aktif otomatis. Tidak ada data yang dibaca atau dikirim keluar.</string>
 </resources>
